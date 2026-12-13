@@ -1,0 +1,5 @@
+/build/
+/ready/
+*.vpk
+*.log
+__pycache__/
