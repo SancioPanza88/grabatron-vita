@@ -1,0 +1,1 @@
+SECTIONS { . = ALIGN(4096) + 0x2000; } INSERT BEFORE .init_array;
