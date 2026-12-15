@@ -66,7 +66,9 @@ struct Batch{
   u0=clamp(u0,0.f,1.f);u1=clamp(u1,0.f,1.f);v0=clamp(v0,0.f,1.f);v1=clamp(v1,0.f,1.f);
   float ca=1,sa=0;
   if(angle!=0){ca=cosf(angle);sa=sinf(angle);}
-  float a=ca*w,b=-sa*w,c=sa*h,d=ca*h;
+  // Same turn direction as the game's physics: the sprite's down axis is (-sin, cos).
+  // The opposite sign splits the claw arm into staggered links as soon as it leans.
+  float a=ca*w,b=sa*w,c=-sa*h,d=ca*h;
   const float rx=fabsf(a)+fabsf(c),ry=fabsf(b)+fabsf(d);
   if(x+rx< -1 || x-rx>VW+1 || y+ry< -1 || y-ry>VH+1)return;
   auto col=rgba(color);

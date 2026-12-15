@@ -104,7 +104,7 @@ int main(int argc,char** argv){
  root="ux0:data/grabatron/";
  sceIoMkdir("ux0:data",0777);sceIoMkdir("ux0:data/grabatron",0777);
  logfile=fopen((root+"vita.log").c_str(),"w");
- note("Grabatron Vita 0.1 (build 13)");
+ note("Grabatron Vita 0.2 (build 14)");
  auto flag=readFile(root+"benchmark.txt",64);
  bool test=!flag.empty();
  const bool extended=test&&flag[0]=='2';

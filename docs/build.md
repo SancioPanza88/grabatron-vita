@@ -9,7 +9,7 @@ bash build.sh
 
 The script verifies the release checksum and extracts the game files into `ready/`. The VPK contains the data from Grabatron 1.5.5. Keep it with this build. The generated C++ methods in `gen/` rely on the field layout of those exact classes. The runtime executes the other methods in `vm.h`. SDL2 handles graphics and input. Music streams through stb_vorbis.
 
-Release 0.1 uses title ID `GRABV0001` and internal version `00.13` so VitaShell can update earlier test builds in place.
+Release 0.2 uses title ID `GRABV0001` and internal version `00.14` so VitaShell can update release 0.1 (`00.13`) in place. The game data is unchanged, so `restore.py` still reads it from the 0.1 package.
 
 ## Frame timing
 
